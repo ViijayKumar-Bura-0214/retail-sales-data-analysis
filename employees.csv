@@ -1,0 +1,51 @@
+employee_id,employee_name,department,salary,hire_date
+E001,Vishal Bhosale,Sales,35500,2023-10-11
+E002,Swati Singh,Sales,47500,2022-04-13
+E003,Harini Deshmukh,Store Operations,50000,2018-12-24
+E004,Naveen Hegde,Customer Service,24000,2021-08-10
+E005,Naveen Chavan,E-commerce,57500,2019-05-15
+E006,Prasad Hegde,Sales,29500,2019-01-08
+E007,Sneha Kaur,Sales,35000,2019-12-30
+E008,Kunal Joshi,Store Operations,44000,2018-12-04
+E009,Ayesha Jain,Customer Service,31500,2025-08-13
+E010,Omkar Kaur,E-commerce,55500,2025-04-18
+E011,Omkar Kulkarni,Sales,23000,2021-03-29
+E012,Meera Kale,Sales,47000,2021-08-26
+E013,Shweta Deshmukh,Sales,38000,2024-09-03
+E014,Neha Gowda,Store Operations,45500,2019-10-20
+E015,Sachin Gowda,Customer Service,31000,2020-03-08
+E016,Amit Gupta,Sales,43500,2018-08-11
+E017,Manoj Deshmukh,Sales,40500,2024-02-23
+E018,Sunita Menon,Sales,46500,2024-12-07
+E019,Ganesh Sharma,Store Operations,35000,2018-05-03
+E020,Simran Jain,Customer Service,34000,2021-05-28
+E021,Sunita Reddy,Sales,40500,2019-03-25
+E022,Sachin More,Sales,31000,2021-12-13
+E023,Kavya Bhosale,Sales,32500,2023-11-10
+E024,Bhavna Hegde,Store Operations,53000,2020-09-16
+E025,Suresh Kaur,Customer Service,24500,2020-02-18
+E026,Tanvi Sharma,SALES,35000,2025-05-20
+E027,Rohan Tiwari,Sales,43500,2023-04-29
+E028,Tushar Rao,Sales,35500,2020-11-01
+E029,Arjun Patel,Store Operations,29000,2018-08-06
+E030,Manoj Jadhav,Customer Service,20000,2022-02-28
+E031,Vishal Kale,Sales ,25500,2022-08-29
+E032,Swati Bhosale,sales,44000,2024-06-09
+E033,Akshay Kulkarni,Store Operations,38500,2022-12-09
+E034,Vishal Shah,Customer Service,37000,2024-12-27
+E035,Suresh Mehta,E-commerce,53500,2019-10-12
+E036,Bhavna Reddy,E-commerce,33500,2024-10-30
+E037,Siddharth Mishra,E-commerce,43500,2019-02-24
+E038,Riya Gowda,E-commerce,61500,2020-03-20
+E039,Aishwarya Agarwal,Customer Service,32500,2021-10-19
+E040,Swapnil Shaikh,Customer Service,27500,2023-02-02
+E041,Simran Gupta,E-commerce,44000,2020-11-13
+E042,Mahesh Kale,E-commerce,38000,2024-04-17
+E043,Aarav Jadhav,E-commerce,49500,2020-09-08
+E044,Kavya Iyer,Customer Service,32500,2020-03-03
+E045,Tanvi Yadav,Customer Service,35000,2020-05-26
+E046,Tushar Deshpande,Sales,35000,2018-09-16
+E047,Rohan Deshpande,Sales,37500,2021-12-01
+E048,Abhishek Gaikwad, store operations,51000,2021-01-21
+E049,Sakshi Jadhav,Customer Service,22000,2021-12-09
+E050,Aarav Hegde,E-commerce,31500,2023-11-21

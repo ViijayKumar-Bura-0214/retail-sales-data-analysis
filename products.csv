@@ -1,0 +1,101 @@
+product_id,product_name,category,brand,cost_price,list_price,stock_quantity
+P001,boAt Airdopes 141 Earbuds,Electronics,boAt,1062.03,1299.0,335
+P002,boAt Rockerz 450 Headphones,Electronics,boAt,1374.89,1799.0,240
+P003,Noise ColorFit Pulse Smartwatch,Electronics,Noise,2235.51,2499.0,87
+P004,Fire-Boltt Ninja Call Smartwatch,Electronics,Fire-Boltt,1782.61,1999.0,148
+P005,Ambrane 20000mAh Power Bank,Electronics,Ambrane,1491.49,1699.0,17
+P006,Portronics 10000mAh Power Bank,Electronics,Portronics,750.21,999.0,-3
+P007,Zebronics Bluetooth Speaker 16W,Electronics,Zebronics,1329.22,1499.0,423
+P008,Zebronics Wireless Mouse,Electronics,Zebronics,344.32,449.0,250
+P009,Portronics Wireless Keyboard Combo,Electronics,Portronics,1006.66,1199.0,487
+P010,Thomson 32-inch HD Smart TV,Electronics,Thomson,10281.09,11999.0,293
+P011,Vu 43-inch Full HD Smart TV,Electronics,Vu,19401.59,21999.0,268
+P012,Lava 5G Smartphone 128GB,Electronics,Lava,9925.31,12999.0,271
+P013,Micromax Smartphone 64GB,ELECTRONICS,Micromax,6588.51,8499.0,135
+P014,Lenovo Tablet 10-inch,Electronics,Lenovo,12190.41,15999.0,363
+P015,Mivi Soundbar 80W,Electronics,Mivi,3328.79,3999.0,481
+P016,Philips Beard Trimmer,Electronics,Philips,988.65,1199.0,305
+P017,Havells Hair Dryer 1200W,Electronics,Havells,880.22,1099.0,366
+P018,HP Laptop 15 Core i3,electronics,HP,34175.13,38990.0,178
+P019,Ambrane USB-C Fast Charger 33W,Electronics,Ambrane,554.17,699.0,445
+P020,Mivi Neckband Earphones,Electronics,Mivi,741.19,899.0,-15
+P021,Manyavar Men's Cotton Kurta,Fashion,Manyavar,1112.23,1799.0,463
+P022,Biba Women's Printed Kurti,FASHION,Biba,626.88,1299.0,356
+P023,Kalanjali Banarasi Silk Saree,Fashion,Kalanjali,2347.84,4499.0,391
+P024,Fabindia Cotton Handloom Saree,fashion,Fabindia,1357.04,2499.0,418
+P025,Peter England Men's Formal Shirt,Fashion,Peter England,675.36,1399.0,493
+P026,Flying Machine Men's Slim Fit Jeans,Fashion,Flying Machine,997.29,1899.0,392
+P027,W for Woman Women's Palazzo Set,Fashion,W for Woman,1248.5,1999.0,382
+P028,Allen Solly Men's Polo T-Shirt,fashion,Allen Solly,556.98,999.0,397
+P029,Libas Women's Anarkali Suit,Fashion,Libas,1513.34,2299.0,66
+P030,Campus Men's Running Shoes,FASHION,Campus,871.74,1499.0,332
+P031,Bata Women's Flat Sandals,Fashion,Bata,-459.17,799.0,477
+P032,Red Tape Men's Leather Formal Shoes,Fashion,Red Tape,1575.73,2499.0,94
+P033,Bewakoof Unisex Hoodie,Fashion,Bewakoof,791.93,1199.0,348
+P034,Manyavar Kids Ethnic Set,fashion,Manyavar,1026.17,1599.0,485
+P035,Hidesign Men's Leather Wallet,Fashion,Hidesign,642.03,1295.0,150
+P036,Lavie Women's Handbag,Fashion,Lavie,1449.92,2199.0,471
+P037,Titan Analog Wrist Watch,Fashion,Titan,2160.36,3495.0,27
+P038,Fastrack Sunglasses UV400,Fashion,Fastrack,667.51,1099.0,465
+P039,Fabindia Men's Nehru Jacket,Fashion,Fabindia,1818.0,2799.0,489
+P040,Go Colors Women's Leggings Pack,Fashion,Go Colors,-436.08,699.0,317
+P041,India Gate Basmati Rice 5kg,Grocery,India Gate,608.06,699.0,362
+P042,Aashirvaad Sharbati Atta 10kg,Grocery,Aashirvaad,508.61,549.0,71
+P043,Tata Sampann Toor Dal 1kg,Grocery,Tata Sampann,160.06,189.0,190
+P044,Tata Sampann Chana Dal 1kg,Grocery,Tata Sampann,109.27,119.0,485
+P045,Fortune Sunflower Oil 5L,Grocery,Fortune,681.92,799.0,105
+P046,Amul Cow Ghee 1L,Grocery,Amul,597.26,649.0,313
+P047,Tata Tea Assam Tea 1kg,Grocery,Tata Tea,453.75,540.0,249
+P048,Bru Filter Coffee 500g,Grocery,Bru,314.72,360.0,145
+P049,Everest Turmeric Powder 500g,Grocery,Everest,143.43,165.0,277
+P050,MDH Garam Masala 200g,Grocery,MDH,147.31,175.0,201
+P051,Tata Salt Iodised Salt 1kg,Grocery,Tata Salt,23.57,28.0,495
+P052,Madhur Sugar 5kg,Grocery,Madhur,257.32,290.0,327
+P053,Britannia Marie Biscuits Family Pack,Grocery,Britannia,108.96,120.0,164
+P054,Maggi Instant Noodles 12-Pack,Grocery,Maggi,138.62,168.0,393
+P055,Haldiram's Aloo Bhujia 1kg,Grocery,Haldiram's,279.91,320.0,150
+P056,Kissan Mixed Fruit Jam 500g,Grocery,Kissan,148.39,170.0,104
+P057,Dabur Honey 500g,Grocery,Dabur,191.16,225.0,441
+P058,24 Mantra Poha 1kg,Grocery,24 Mantra,129.42,140.0,199
+P059,Happilo Almonds 500g,Grocery,Happilo,508.64,549.0,54
+P060,Nutraj Cashews 500g,Grocery,Nutraj,-521.86,599.0,458
+P061,Prestige Pressure Cooker 5L,Home & Kitchen,Prestige,1474.61,2199.0,464
+P062,Hawkins Pressure Cooker 3L,Home & Kitchen,Hawkins,1077.67,1599.0,274
+P063,Bajaj Mixer Grinder 750W,Home & Kitchen,Bajaj,2583.45,3299.0,109
+P064,Preethi Mixer Grinder 500W,HOME & KITCHEN,Preethi,1845.43,2799.0,111
+P065,Pigeon Induction Cooktop,Home & Kitchen,Pigeon,1376.62,1899.0,328
+P066,Prestige Non-Stick Tawa,Home & Kitchen,Prestige,591.93,899.0,184
+P067,Milton Stainless Steel Dinner Set,Home & Kitchen,Milton,1716.78,2499.0,323
+P068,Cello Water Bottle Set of 6,Home & Kitchen,Cello,373.42,499.0,165
+P069,Milton Thermosteel Flask 1L,Home & Kitchen,Milton,604.64,949.0,344
+P070,Pigeon Electric Kettle 1.5L,Home & Kitchen,Pigeon,478.73,749.0,319
+P071,Crompton Ceiling Fan 1200mm,Home & Kitchen,Crompton,1294.45,1899.0,447
+P072,Bajaj Dry Iron 1000W,Home & Kitchen,Bajaj,509.89,699.0,431
+P073,Butterfly Gas Stove 3 Burner,Home & Kitchen,Butterfly,2538.2,3499.0,491
+P074,Bombay Dyeing Cotton Double Bedsheet,Home & Kitchen,Bombay Dyeing,848.29,1199.0,20
+P075,Trident Bath Towel Set,Home & Kitchen,Trident,-629.4,799.0,393
+P076,Nayasa Storage Container Set,Home & Kitchen,Nayasa,453.68,649.0,186
+P077,Wipro LED Bulb 9W Pack of 4,Home & Kitchen,Wipro,298.62,399.0,417
+P078,Kent Water Purifier RO,Home & Kitchen,Kent,9698.82,14999.0,168
+P079,Symphony Air Cooler 50L,Home & Kitchen,Symphony,6270.94,8999.0,295
+P080,Orient Room Heater 2000W,Home & Kitchen,Orient,1341.22,1999.0,192
+P081,SG Kashmir Willow Cricket Bat,Sports & Fitness,SG,1138.67,1899.0,215
+P082,SS English Willow Cricket Bat,Sports & Fitness,SS,5727.19,8499.0,339
+P083,SG Leather Cricket Ball Pack,SPORTS & FITNESS,SG,610.95,999.0,399
+P084,Yonex Badminton Racquet Pair,Sports & Fitness,Yonex,943.78,1499.0,78
+P085,Li-Ning Shuttlecock Tube,Sports & Fitness,Li-Ning,428.68,599.0,171
+P086,Nivia Football Size 5,Sports & Fitness,Nivia,457.61,749.0,324
+P087,Cosco Volleyball,Sports & Fitness,Cosco,458.75,699.0,290
+P088,Nivia Basketball Size 7,Sports & Fitness,Nivia,672.25,899.0,165
+P089,Boldfit Yoga Mat 6mm,Sports & Fitness,Boldfit,397.75,599.0,337
+P090,Kore Dumbbell Set 10kg,Sports & Fitness,Kore,1104.64,1499.0,76
+P091,Boldfit Resistance Band Set,Sports & Fitness,Boldfit,371.44,499.0,206
+P092,Cosco Skipping Rope,Sports & Fitness,Cosco,163.44,249.0,19
+P093,Kobo Gym Gloves,Sports & Fitness,Kobo,280.62,399.0,-5
+P094,Vector X Cycling Helmet,Sports & Fitness,Vector X,616.14,899.0,484
+P095,Synco Carrom Board Full Size,Sports & Fitness,Synco,1736.62,2299.0,173
+P096,MuscleBlaze Whey Protein 1kg,Sports & Fitness,MuscleBlaze,1641.61,2499.0,-14
+P097,Wildcraft Sports Duffel Bag,Sports & Fitness,Wildcraft,895.35,1299.0,410
+P098,Wildcraft Trekking Backpack 45L,Sports & Fitness,Wildcraft,1758.73,2999.0,264
+P099,PowerMax Motorised Treadmill,Sports & Fitness,PowerMax,15408.69,24999.0,387
+P100,HealthKart Sipper Shaker Bottle,Sports & Fitness,HealthKart,209.69,299.0,152

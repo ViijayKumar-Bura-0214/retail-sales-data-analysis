@@ -1,0 +1,11 @@
+store_id,store_name,store_city,state,sales_channel
+S01,Deccan Retail Hub,Pune,Maharashtra,Omnichannel
+S02,Sahyadri Central,Mumbai,Maharashtra,Omnichannel
+S03,Godavari Bazaar,Nashik,Maharashtra,Offline
+S04,Orange City Mart,Nagpur,Maharashtra,Offline
+S05,Panchganga Plaza,Kolhapur,Maharashtra,Offline
+S06,Siddheshwar Superstore,Solapur,Maharashtra,Offline
+S07,Sabarmati Square,Ahmedabad,Gujarat,Omnichannel
+S08,Malwa Market,Indore,Madhya Pradesh,Online
+S09,Charminar Galleria,Hyderabad,Telangana,Online
+S10,Silicon City Store,Bengaluru,Karnataka,Omnichannel
