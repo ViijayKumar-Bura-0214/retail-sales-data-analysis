@@ -13,7 +13,10 @@ Python, Pandas, NumPy, Matplotlib, Jupyter Notebook
 5. Wrote business insights and recommendations
 
 ## Key findings
-- (Add 3-4 findings with numbers from your final run)
+- Completed sales: ₹97.09 lakh revenue and ₹17.75 lakh profit (18.28% margin)
+- Electronics earned the most revenue (₹29.91 lakh) but only about 9% margin
+- Fashion earned the most profit (₹7.24 lakh), at about 31% margin
+- Mumbai was the top city by revenue (₹18.70 lakh)
 
 ## How to run
 pip install pandas numpy matplotlib notebook
